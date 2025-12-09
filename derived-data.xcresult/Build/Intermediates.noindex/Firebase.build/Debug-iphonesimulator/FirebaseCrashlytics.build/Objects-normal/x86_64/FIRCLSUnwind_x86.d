@@ -1,0 +1,33 @@
+dependencies: \
+  /Applications/Xcode-26.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/usr/include/Darwin.modulemap \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Unwind/FIRCLSUnwind_x86.c \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Unwind/FIRCLSUnwind_x86.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSFeatures.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSDefines.h \
+  /Applications/Xcode-26.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/usr/include/DarwinFoundation1.modulemap \
+  /Applications/Xcode-26.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/module.modulemap \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Unwind/Compact/FIRCLSCompactUnwind.h \
+  /Applications/Xcode-26.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/usr/include/DarwinFoundation2.modulemap \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSThreadState.h \
+  /Applications/Xcode-26.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/usr/include/DarwinFoundation3.modulemap \
+  /Applications/Xcode-26.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/usr/include/DarwinBasic.modulemap \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Unwind/Compact/FIRCLSCompactUnwind_Private.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Unwind/Dwarf/FIRCLSDwarfUnwind.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Unwind/Dwarf/FIRCLSDwarfUnwindRegisters.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Unwind/FIRCLSUnwind.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSUtility.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Components/FIRCLSGlobals.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Components/FIRCLSContext.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Components/FIRCLSBinaryImage.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSFile.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Shared/FIRCLSMachO/FIRCLSMachO.h \
+  /Applications/Xcode-26.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/CoreFoundation.framework/Modules/module.modulemap \
+  /Applications/Xcode-26.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/usr/include/dispatch.modulemap \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Components/FIRCLSHost.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Components/FIRCLSUserLogging.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Handlers/FIRCLSException.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Handlers/FIRCLSMachException.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Handlers/FIRCLSSignal.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSAllocate.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSInternalLogging.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Unwind/FIRCLSUnwind_arch.h

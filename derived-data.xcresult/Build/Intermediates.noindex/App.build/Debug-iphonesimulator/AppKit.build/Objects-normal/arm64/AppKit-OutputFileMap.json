@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit-primary.dia",
+    "emit-module-dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit-primary-emit-module.dia",
+    "pch" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit-primary.swiftdeps"
+  },
+  "/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/Sources/AppKit/AppKit.swift" : {
+    "const-values" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit.swiftconstvalues",
+    "dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit.d",
+    "diagnostics" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit.dia",
+    "index-unit-output-path" : "/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit.o",
+    "llvm-bc" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit.bc",
+    "object" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit.o",
+    "swift-dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit.swiftdeps",
+    "swiftmodule" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/AppKit.build/Objects-normal/arm64/AppKit~partial.swiftmodule"
+  }
+}

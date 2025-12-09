@@ -1,0 +1,4 @@
+framework module FirebaseCoreInternal {
+  header "FirebaseCoreInternal-Swift.h"
+  requires objc
+}

@@ -1,0 +1,30 @@
+{
+  "/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/Alamofire/Source/Core/RequestTaskMap.swift" : {
+    "const-values" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/RequestTaskMap.swiftconstvalues",
+    "dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/RequestTaskMap.d",
+    "diagnostics" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/RequestTaskMap.dia",
+    "object" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/RequestTaskMap.o",
+    "swift-dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/RequestTaskMap.swiftdeps"
+  },
+  "/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/Alamofire/Source/Core/Response.swift" : {
+    "const-values" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/Response.swiftconstvalues",
+    "dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/Response.d",
+    "diagnostics" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/Response.dia",
+    "object" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/Response.o",
+    "swift-dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/Response.swiftdeps"
+  },
+  "/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/Alamofire/Source/Core/Session.swift" : {
+    "const-values" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/Session.swiftconstvalues",
+    "dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/Session.d",
+    "diagnostics" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/Session.dia",
+    "object" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/Session.o",
+    "swift-dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/Session.swiftdeps"
+  },
+  "/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/Alamofire/Source/Core/SessionDelegate.swift" : {
+    "const-values" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/SessionDelegate.swiftconstvalues",
+    "dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/SessionDelegate.d",
+    "diagnostics" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/SessionDelegate.dia",
+    "object" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/SessionDelegate.o",
+    "swift-dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/Alamofire.build/Debug-iphonesimulator/Alamofire.build/Objects-normal/x86_64/SessionDelegate.swiftdeps"
+  }
+}

@@ -1,0 +1,12 @@
+/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/FirebaseCore/Internal/Sources/HeartbeatLogging/Heartbeat.swift
+/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/FirebaseCore/Internal/Sources/HeartbeatLogging/HeartbeatController.swift
+/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/FirebaseCore/Internal/Sources/HeartbeatLogging/HeartbeatLoggingTestUtils.swift
+/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/FirebaseCore/Internal/Sources/HeartbeatLogging/HeartbeatStorage.swift
+/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/FirebaseCore/Internal/Sources/HeartbeatLogging/HeartbeatsBundle.swift
+/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/FirebaseCore/Internal/Sources/HeartbeatLogging/HeartbeatsPayload.swift
+/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/FirebaseCore/Internal/Sources/HeartbeatLogging/RingBuffer.swift
+/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/FirebaseCore/Internal/Sources/HeartbeatLogging/Storage.swift
+/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/FirebaseCore/Internal/Sources/HeartbeatLogging/StorageFactory.swift
+/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/FirebaseCore/Internal/Sources/HeartbeatLogging/WeakContainer.swift
+/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/FirebaseCore/Internal/Sources/HeartbeatLogging/_ObjC_HeartbeatController.swift
+/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/FirebaseCore/Internal/Sources/HeartbeatLogging/_ObjC_HeartbeatsPayload.swift

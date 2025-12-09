@@ -1,0 +1,23 @@
+moduledependenciestarget: \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/module.modulemap \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromises.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+All.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromiseError.h \
+  /Applications/Xcode-26.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Always.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Any.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Async.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Await.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Catch.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Delay.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Do.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Race.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Recover.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Reduce.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Retry.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Then.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Timeout.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Validate.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Wrap.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/promises/Sources/FBLPromises/include/FBLPromise+Testing.h

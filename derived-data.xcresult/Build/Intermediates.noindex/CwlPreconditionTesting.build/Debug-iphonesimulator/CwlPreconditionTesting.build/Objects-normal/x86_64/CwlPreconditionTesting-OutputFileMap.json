@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlPreconditionTesting-primary.dia",
+    "emit-module-dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlPreconditionTesting-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlPreconditionTesting-primary-emit-module.dia",
+    "pch" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlPreconditionTesting-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlPreconditionTesting-primary.swiftdeps"
+  },
+  "/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/CwlPreconditionTesting/Sources/CwlPreconditionTesting/CwlBadInstructionException.swift" : {
+    "const-values" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlBadInstructionException.swiftconstvalues",
+    "dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlBadInstructionException.d",
+    "diagnostics" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlBadInstructionException.dia",
+    "index-unit-output-path" : "/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlBadInstructionException.o",
+    "llvm-bc" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlBadInstructionException.bc",
+    "object" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlBadInstructionException.o",
+    "swift-dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlBadInstructionException.swiftdeps",
+    "swiftmodule" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlBadInstructionException~partial.swiftmodule"
+  },
+  "/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/CwlPreconditionTesting/Sources/CwlPreconditionTesting/CwlCatchBadInstruction.swift" : {
+    "const-values" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlCatchBadInstruction.swiftconstvalues",
+    "dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlCatchBadInstruction.d",
+    "diagnostics" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlCatchBadInstruction.dia",
+    "index-unit-output-path" : "/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlCatchBadInstruction.o",
+    "llvm-bc" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlCatchBadInstruction.bc",
+    "object" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlCatchBadInstruction.o",
+    "swift-dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlCatchBadInstruction.swiftdeps",
+    "swiftmodule" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlCatchBadInstruction~partial.swiftmodule"
+  },
+  "/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/CwlPreconditionTesting/Sources/CwlPreconditionTesting/CwlDarwinDefinitions.swift" : {
+    "const-values" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlDarwinDefinitions.swiftconstvalues",
+    "dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlDarwinDefinitions.d",
+    "diagnostics" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlDarwinDefinitions.dia",
+    "index-unit-output-path" : "/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlDarwinDefinitions.o",
+    "llvm-bc" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlDarwinDefinitions.bc",
+    "object" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlDarwinDefinitions.o",
+    "swift-dependencies" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlDarwinDefinitions.swiftdeps",
+    "swiftmodule" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/CwlPreconditionTesting.build/Debug-iphonesimulator/CwlPreconditionTesting.build/Objects-normal/x86_64/CwlDarwinDefinitions~partial.swiftmodule"
+  }
+}

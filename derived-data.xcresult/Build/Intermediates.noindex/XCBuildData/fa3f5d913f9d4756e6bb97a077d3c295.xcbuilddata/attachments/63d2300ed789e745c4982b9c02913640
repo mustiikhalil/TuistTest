@@ -1,0 +1,4 @@
+framework module FirebaseSessions {
+  header "FirebaseSessions-Swift.h"
+  requires objc
+}

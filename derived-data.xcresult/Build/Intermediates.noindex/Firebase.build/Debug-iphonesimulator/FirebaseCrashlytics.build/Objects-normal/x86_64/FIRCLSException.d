@@ -1,0 +1,37 @@
+dependencies: \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Handlers/FIRCLSException.mm \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Handlers/FIRCLSException.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Private/FIRExceptionModel_Private.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Public/FirebaseCrashlytics/FIRExceptionModel.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Public/FirebaseCrashlytics/FIRStackFrame.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Private/FIRStackFrame_Private.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Components/FIRCLSApplication.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Components/FIRCLSContext.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Components/FIRCLSBinaryImage.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSFeatures.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSDefines.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSFile.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Shared/FIRCLSMachO/FIRCLSMachO.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Components/FIRCLSHost.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Components/FIRCLSUserLogging.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Handlers/FIRCLSMachException.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Handlers/FIRCLSSignal.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSAllocate.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSInternalLogging.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSLogger.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Components/FIRCLSGlobals.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Components/FIRCLSProcess.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Handlers/FIRCLSHandler.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSUtility.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Controllers/FIRCLSReportManager_Private.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Controllers/FIRCLSReportManager.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Public/FirebaseCrashlytics/FIRCrashlytics.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Public/FirebaseCrashlytics/FIRCrashlyticsReport.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Helpers/FIRCLSProfiling.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Controllers/FIRCLSReportUploader.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Models/FIRCLSLaunchMarkerModel.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Models/FIRCLSFileManager.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Models/FIRCLSExecutionIdentifierModel.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Models/FIRCLSInternalReport.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Operations/Symbolication/FIRCLSDemangleOperation.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Operations/Symbolication/FIRCLSThreadArrayOperation.h

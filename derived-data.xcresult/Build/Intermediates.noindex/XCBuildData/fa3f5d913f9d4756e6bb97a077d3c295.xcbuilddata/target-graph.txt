@@ -1,0 +1,79 @@
+Target dependency graph (32 targets)
+Target 'CwlPreconditionTesting' in project 'CwlPreconditionTesting'
+➜ Explicit dependency on target 'CwlMachBadInstructionHandler' in project 'CwlPreconditionTesting'
+➜ Implicit dependency on target 'CwlCatchException' in project 'CwlCatchException' via file 'CwlCatchException.framework' in build phase 'Copy Files'
+Target 'CwlMachBadInstructionHandler' in project 'CwlPreconditionTesting' (no dependencies)
+Target 'CwlCatchException' in project 'CwlCatchException'
+➜ Explicit dependency on target 'CwlCatchExceptionSupport' in project 'CwlCatchException'
+Target 'CwlCatchExceptionSupport' in project 'CwlCatchException' (no dependencies)
+Target 'CrashManager' in project 'App' (no dependencies)
+Target 'AppKit' in project 'App'
+➜ Implicit dependency on target 'Alamofire' in project 'Alamofire' via file 'Alamofire.framework' in build phase 'Copy Files'
+➜ Implicit dependency on target 'FirebaseCrashlytics' in project 'Firebase' via file 'FirebaseCrashlytics.framework' in build phase 'Copy Files'
+Target 'FirebaseCrashlytics' in project 'Firebase'
+➜ Explicit dependency on target 'FirebaseCore' in project 'Firebase'
+➜ Explicit dependency on target 'FirebaseInstallations' in project 'Firebase'
+➜ Explicit dependency on target 'FirebaseSessions' in project 'Firebase'
+➜ Implicit dependency on target 'FBLPromises' in project 'Promises' via file 'FBLPromises.framework' in build phase 'Copy Files'
+➜ Implicit dependency on target 'GoogleDataTransport' in project 'GoogleDataTransport' via file 'GoogleDataTransport.framework' in build phase 'Copy Files'
+➜ Implicit dependency on target 'GoogleUtilities-Environment' in project 'GoogleUtilities' via file 'GoogleUtilities_Environment.framework' in build phase 'Copy Files'
+➜ Implicit dependency on target 'nanopb' in project 'nanopb' via file 'nanopb.framework' in build phase 'Copy Files'
+Target 'FirebaseSessions' in project 'Firebase'
+➜ Explicit dependency on target 'FirebaseCore' in project 'Firebase'
+➜ Explicit dependency on target 'FirebaseCoreExtension' in project 'Firebase'
+➜ Explicit dependency on target 'FirebaseInstallations' in project 'Firebase'
+➜ Explicit dependency on target 'FirebaseSessionsObjC' in project 'Firebase'
+➜ Implicit dependency on target 'GoogleDataTransport' in project 'GoogleDataTransport' via file 'GoogleDataTransport.framework' in build phase 'Copy Files'
+➜ Implicit dependency on target 'GoogleUtilities-Environment' in project 'GoogleUtilities' via file 'GoogleUtilities_Environment.framework' in build phase 'Copy Files'
+➜ Implicit dependency on target 'Promises' in project 'Promises' via file 'Promises.framework' in build phase 'Copy Files'
+Target 'Promises' in project 'Promises'
+➜ Explicit dependency on target 'FBLPromises' in project 'Promises'
+➜ Explicit dependency on target 'Promises_Promises' in project 'Promises'
+Target 'Promises_Promises' in project 'Promises' (no dependencies)
+Target 'GoogleDataTransport' in project 'GoogleDataTransport'
+➜ Explicit dependency on target 'GoogleDataTransport_GoogleDataTransport' in project 'GoogleDataTransport'
+➜ Implicit dependency on target 'FBLPromises' in project 'Promises' via file 'FBLPromises.framework' in build phase 'Copy Files'
+➜ Implicit dependency on target 'GoogleUtilities-Environment' in project 'GoogleUtilities' via file 'GoogleUtilities_Environment.framework' in build phase 'Copy Files'
+➜ Implicit dependency on target 'nanopb' in project 'nanopb' via file 'nanopb.framework' in build phase 'Copy Files'
+Target 'GoogleDataTransport_GoogleDataTransport' in project 'GoogleDataTransport' (no dependencies)
+Target 'FirebaseSessionsObjC' in project 'Firebase'
+➜ Implicit dependency on target 'GoogleUtilities-Environment' in project 'GoogleUtilities' via file 'GoogleUtilities_Environment.framework' in build phase 'Copy Files'
+➜ Implicit dependency on target 'nanopb' in project 'nanopb' via file 'nanopb.framework' in build phase 'Copy Files'
+Target 'nanopb' in project 'nanopb' (no dependencies)
+Target 'FirebaseCoreExtension' in project 'Firebase' (no dependencies)
+Target 'FirebaseInstallations' in project 'Firebase'
+➜ Explicit dependency on target 'FirebaseCore' in project 'Firebase'
+➜ Implicit dependency on target 'FBLPromises' in project 'Promises' via file 'FBLPromises.framework' in build phase 'Copy Files'
+➜ Implicit dependency on target 'GoogleUtilities-Environment' in project 'GoogleUtilities' via file 'GoogleUtilities_Environment.framework' in build phase 'Copy Files'
+➜ Implicit dependency on target 'GoogleUtilities-UserDefaults' in project 'GoogleUtilities' via file 'GoogleUtilities_UserDefaults.framework' in build phase 'Copy Files'
+Target 'GoogleUtilities-UserDefaults' in project 'GoogleUtilities'
+➜ Explicit dependency on target 'GoogleUtilities-Logger' in project 'GoogleUtilities'
+➜ Explicit dependency on target 'GoogleUtilities_GoogleUtilities_UserDefaults' in project 'GoogleUtilities'
+Target 'GoogleUtilities_GoogleUtilities_UserDefaults' in project 'GoogleUtilities' (no dependencies)
+Target 'FirebaseCore' in project 'Firebase'
+➜ Explicit dependency on target 'Firebase' in project 'Firebase'
+➜ Explicit dependency on target 'FirebaseCoreInternal' in project 'Firebase'
+➜ Implicit dependency on target 'GoogleUtilities-Environment' in project 'GoogleUtilities' via file 'GoogleUtilities_Environment.framework' in build phase 'Copy Files'
+➜ Implicit dependency on target 'GoogleUtilities-Logger' in project 'GoogleUtilities' via file 'GoogleUtilities_Logger.framework' in build phase 'Copy Files'
+Target 'GoogleUtilities-Logger' in project 'GoogleUtilities'
+➜ Explicit dependency on target 'GoogleUtilities-Environment' in project 'GoogleUtilities'
+➜ Explicit dependency on target 'GoogleUtilities_GoogleUtilities_Logger' in project 'GoogleUtilities'
+Target 'GoogleUtilities_GoogleUtilities_Logger' in project 'GoogleUtilities' (no dependencies)
+Target 'GoogleUtilities-Environment' in project 'GoogleUtilities'
+➜ Explicit dependency on target 'GoogleUtilities_GoogleUtilities_Environment' in project 'GoogleUtilities'
+➜ Explicit dependency on target 'third-party-IsAppEncrypted' in project 'GoogleUtilities'
+➜ Implicit dependency on target 'FBLPromises' in project 'Promises' via file 'FBLPromises.framework' in build phase 'Copy Files'
+Target 'FBLPromises' in project 'Promises'
+➜ Explicit dependency on target 'Promises_FBLPromises' in project 'Promises'
+Target 'Promises_FBLPromises' in project 'Promises' (no dependencies)
+Target 'third-party-IsAppEncrypted' in project 'GoogleUtilities' (no dependencies)
+Target 'GoogleUtilities_GoogleUtilities_Environment' in project 'GoogleUtilities' (no dependencies)
+Target 'FirebaseCoreInternal' in project 'Firebase'
+➜ Implicit dependency on target 'GoogleUtilities-NSData' in project 'GoogleUtilities' via file 'GoogleUtilities_NSData.framework' in build phase 'Copy Files'
+Target 'GoogleUtilities-NSData' in project 'GoogleUtilities'
+➜ Explicit dependency on target 'GoogleUtilities_GoogleUtilities_NSData' in project 'GoogleUtilities'
+Target 'GoogleUtilities_GoogleUtilities_NSData' in project 'GoogleUtilities' (no dependencies)
+Target 'Firebase' in project 'Firebase' (no dependencies)
+Target 'Alamofire' in project 'Alamofire'
+➜ Explicit dependency on target 'Alamofire_Alamofire' in project 'Alamofire'
+Target 'Alamofire_Alamofire' in project 'Alamofire' (no dependencies)

@@ -1,0 +1,21 @@
+dependencies: \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCCTLibrary/GDTCCTNanopbHelpers.m \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCCTLibrary/Private/GDTCCTNanopbHelpers.h \
+  /Applications/Xcode-26.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCORLibrary/Internal/GDTCORReachability.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCORLibrary/Internal/GDTCORPlatform.h \
+  /Applications/Xcode-26.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/SystemConfiguration.framework/Modules/module.modulemap \
+  /Applications/Xcode-26.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/UIKit.framework/Modules/module.modulemap \
+  /Applications/Xcode-26.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/CoreTelephony.framework/Modules/module.modulemap \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCORLibrary/Public/GoogleDataTransport/GDTCOREvent.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCORLibrary/Public/GoogleDataTransport/GDTCOREventDataObject.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCORLibrary/Public/GoogleDataTransport/GDTCORTargets.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCORLibrary/Public/GoogleDataTransport/GDTCORProductData.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCCTLibrary/Protogen/nanopb/cct.nanopb.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/../../tuist-derived/nanopb/nanopb.modulemap \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCCTLibrary/Protogen/nanopb/compliance.nanopb.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCCTLibrary/Protogen/nanopb/external_privacy_context.nanopb.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCCTLibrary/Protogen/nanopb/external_prequest_context.nanopb.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCORLibrary/Public/GoogleDataTransport/GDTCORClock.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCORLibrary/Public/GoogleDataTransport/GDTCORConsoleLogger.h \
+  /Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/.build/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCCTLibrary/Public/GDTCOREvent+GDTCCTSupport.h

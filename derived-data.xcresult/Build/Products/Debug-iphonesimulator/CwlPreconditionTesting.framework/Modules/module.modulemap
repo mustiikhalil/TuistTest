@@ -1,0 +1,4 @@
+framework module CwlPreconditionTesting {
+  header "CwlPreconditionTesting-Swift.h"
+  requires objc
+}

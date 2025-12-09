@@ -1,0 +1,5 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/mkha/development/derived-data/Build/Products/Debug-iphonesimulator/CrashManager.framework/CrashManager'
+relocations:     []
+...

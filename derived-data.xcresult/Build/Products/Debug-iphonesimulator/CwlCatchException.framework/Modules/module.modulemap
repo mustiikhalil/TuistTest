@@ -1,0 +1,4 @@
+framework module CwlCatchException {
+  header "CwlCatchException-Swift.h"
+  requires objc
+}

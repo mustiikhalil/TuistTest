@@ -1,0 +1,4 @@
+framework module CrashManager {
+  header "CrashManager-Swift.h"
+  requires objc
+}

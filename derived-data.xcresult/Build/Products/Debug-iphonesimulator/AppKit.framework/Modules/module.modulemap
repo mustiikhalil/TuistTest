@@ -1,0 +1,4 @@
+framework module AppKit {
+  header "AppKit-Swift.h"
+  requires objc
+}

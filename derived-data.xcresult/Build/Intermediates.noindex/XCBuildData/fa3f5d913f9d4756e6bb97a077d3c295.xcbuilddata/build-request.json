@@ -1,0 +1,140 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "731e0649a8d8f99dfd17e84d5335638e28fbaafbb4658b5cb8d18baedd298d60"
+    },
+    {
+      "guid" : "0ca3007d900a678c2b4d53418799ee3d949386accbab5facf0ec83ca0ffcd096"
+    },
+    {
+      "guid" : "0ca3007d900a678c2b4d53418799ee3d7cece1186b754b0501440355bf8f3ed2"
+    },
+    {
+      "guid" : "88ef5167059abfd52e42e3f7e579362706222001d7b6d605fda729ca441bfca4"
+    },
+    {
+      "guid" : "88ef5167059abfd52e42e3f7e579362752b68ec28c05ed8bb052474fd90f4348"
+    },
+    {
+      "guid" : "d452ee749032075ccc4188517fe5e2c8dd7feea6503a3f139cb3a82d44dacd81"
+    },
+    {
+      "guid" : "d452ee749032075ccc4188517fe5e2c8c0506d72bcfc296b282d29d8d2ad4658"
+    },
+    {
+      "guid" : "e5e36e5796c54367816471aa163932a45ad88ff39dbf7aeba08e683e9c014071"
+    },
+    {
+      "guid" : "f0c108f02d0830adad9639daaa02516db65d7969eff3617740c5e6d9fd83b7e4"
+    },
+    {
+      "guid" : "f0c108f02d0830adad9639daaa02516d5f9cf40b3c2a0674ce5f9f6163c672d8"
+    },
+    {
+      "guid" : "f0c108f02d0830adad9639daaa02516d99c7854589ea5b17e4aab9817b06ac3b"
+    },
+    {
+      "guid" : "f0c108f02d0830adad9639daaa02516df0dfba771de82c848f395deea904dd58"
+    },
+    {
+      "guid" : "f0c108f02d0830adad9639daaa02516def8a9e3e8c8fce1895cad8548b97b090"
+    },
+    {
+      "guid" : "f0c108f02d0830adad9639daaa02516decc9d87ff837814339df49fe0c151bb9"
+    },
+    {
+      "guid" : "f0c108f02d0830adad9639daaa02516d8081e96d5875452b837ba974def51694"
+    },
+    {
+      "guid" : "f0c108f02d0830adad9639daaa02516d12c2e81dced4104d0d168f65b0853648"
+    },
+    {
+      "guid" : "f874b2069f6487366a9ee3c1022b852ae5a3443f07f40378dae1f30f9c34d962"
+    },
+    {
+      "guid" : "266d156d546d9786b08afb98f4e5ad3269a6634adc2b61aa80ed9233b3474aa6"
+    },
+    {
+      "guid" : "266d156d546d9786b08afb98f4e5ad32a87120e97b7f9b87af22685154032dae"
+    },
+    {
+      "guid" : "266d156d546d9786b08afb98f4e5ad32cbf71632934f06e1d0aadbe82d66947c"
+    },
+    {
+      "guid" : "266d156d546d9786b08afb98f4e5ad322dc00f3cc745c512636e672af56ac211"
+    },
+    {
+      "guid" : "e5e36e5796c54367816471aa163932a44b976bb8b9921612e9aadeeee79f8126"
+    },
+    {
+      "guid" : "04f2d89eb15989cc4b0905d5a07124e57c9ad48856f36905eaabcfe657d1a044"
+    },
+    {
+      "guid" : "266d156d546d9786b08afb98f4e5ad324125481cac3cf8a29408de99e13c1138"
+    }
+  ],
+  "containerPath" : "/Users/mkha/development/tuist/cli/Fixtures/app_with_spm_dependencies/App.xcworkspace",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "undefined_arch",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : true,
+      "platform" : "iphonesimulator",
+      "sdk" : "iphonesimulator26.2",
+      "sdkVariant" : "iphonesimulator",
+      "supportedArchitectures" : [
+        "i386",
+        "x86_64"
+      ],
+      "targetArchitecture" : "undefined_arch"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/mkha/development/derived-data/Build/Products",
+      "derivedDataPath" : "/Users/mkha/development/derived-data",
+      "indexDataStoreFolderPath" : "/Users/mkha/development/derived-data/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/mkha/development/derived-data/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/mkha/development/derived-data/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "CODE_SIGN_ENTITLEMENTS" : "",
+          "CODE_SIGN_IDENTITY" : "",
+          "CODE_SIGNING_ALLOWED" : "NO",
+          "CODE_SIGNING_REQUIRED" : "NO",
+          "COMPILER_INDEX_STORE_ENABLE" : "NO",
+          "DEBUG_INFORMATION_FORMAT" : "dwarf-with-dsym",
+          "ONLY_ACTIVE_ARCH" : "NO",
+          "SKIP_INSTALL" : "NO"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "COLOR_DIAGNOSTICS" : "YES",
+          "diagnostic_message_length" : "255",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}
